@@ -178,7 +178,7 @@
 
 <!-- ========== HERO ========== -->
 <section id="accueil" class="relative h-screen flex items-center justify-center overflow-hidden">
-    <img id="hero-img" src="images/chaise-1.png" alt="Chaise Évolve" class="w-full h-full object-cover opacity-55">
+    <img id="hero-img" src="chaise-1.png" alt="Chaise Évolve" class="w-full h-full object-cover opacity-55">
     <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"></div>
 
     <div class="relative z-10 max-w-5xl mx-auto px-6 text-center">
@@ -204,21 +204,21 @@
         <!-- Colonne images -->
         <div class="lg:col-span-7">
             <div class="relative h-[600px] rounded-3xl studio-shadow overflow-hidden bg-black/30">
-                <img id="mainImg" src="images/chaise-1.png" alt="Chaise Évolve" class="w-full h-full object-cover product-img wood-glare">
+                <img id="mainImg" src="chaise-1.png" alt="Chaise Évolve" class="w-full h-full object-cover product-img wood-glare">
             </div>
 
             <div class="mt-6 flex gap-3 overflow-x-auto pb-2 scrollbar-hidden">
                 <button onclick="setMainImage(0, this)" class="thumbnail active w-20 h-20 object-cover rounded-xl shrink-0 border-white/10 bg-black/20">
-                    <img src="images/chaise-1.png" class="w-full h-full object-cover rounded-lg">
+                    <img src="chaise-1.png" class="w-full h-full object-cover rounded-lg">
                 </button>
                 <button onclick="setMainImage(1, this)" class="thumbnail w-20 h-20 object-cover rounded-xl shrink-0 border-white/10 bg-black/20 opacity-60 hover:opacity-100">
-                    <img src="images/chaise-2.png" class="w-full h-full object-cover rounded-lg">
+                    <img src="chaise-2.png" class="w-full h-full object-cover rounded-lg">
                 </button>
                 <button onclick="setMainImage(2, this)" class="thumbnail w-20 h-20 object-cover rounded-xl shrink-0 border-white/10 bg-black/20 opacity-60 hover:opacity-100">
-                    <img src="images/chaise-3.png" class="w-full h-full object-cover rounded-lg">
+                    <img src="chaise-3.png" class="w-full h-full object-cover rounded-lg">
                 </button>
                 <button onclick="setMainImage(3, this)" class="thumbnail w-20 h-20 object-cover rounded-xl shrink-0 border-white/10 bg-black/20 opacity-60 hover:opacity-100">
-                    <img src="images/chaise-4.png" class="w-full h-full object-cover rounded-lg">
+                    <img src="chaise-4.png" class="w-full h-full object-cover rounded-lg">
                 </button>
             </div>
 
@@ -433,17 +433,17 @@
 </div>
 
 <script>
-    // ---------- Données : 1 seul produit, 4 images ----------
+    // ---------- Données : 1 seul produit, 4 images (à la racine) ----------
     const product = {
         id: 1,
         nom: "Chaise Longue Évolve",
         description: "Cuir beige, structure noyer massif, appuie-tête tissu rouge. Confort absolu.",
         prix: 2490,
         images: [
-            "images/chaise-1.png",
-            "images/chaise-2.png",
-            "images/chaise-3.png",
-            "images/chaise-4.png"
+            "chaise-1.png",
+            "chaise-2.png",
+            "chaise-3.png",
+            "chaise-4.png"
         ],
         stock: 5
     };
